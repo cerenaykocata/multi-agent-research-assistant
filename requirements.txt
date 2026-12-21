@@ -1,0 +1,10 @@
+# Sürümler, kodun test edildiği ortamdan alındı (Python 3.13).
+# Kendi çalışan ortamınızda farklı sürümler varsa `pip freeze` çıktısıyla güncelleyin.
+crewai==1.15.51
+ddgs==9.16.1
+streamlit==1.68.0
+reportlab==5.0.1
+trafilatura==2.4.0
+
+# Testler için
+pytest==9.1.1

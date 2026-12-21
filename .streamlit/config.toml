@@ -1,0 +1,13 @@
+[theme]
+base = "dark"
+primaryColor = "#2DD4BF"
+backgroundColor = "#060B16"
+secondaryBackgroundColor = "#0E1A2B"
+textColor = "#E8EEF6"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+[client]
+# "Deploy" butonunu ve geliştirici menüsünü gizler
+toolbarMode = "minimal"
